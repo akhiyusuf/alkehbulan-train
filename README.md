@@ -5,3 +5,5 @@ Playable demo: https://akhiyusuf.github.io/alkehbulan-train/
 Works on a phone or a computer. On a phone, hold Throttle or Brake (or tap once to keep it on); tap Bell, Whistle, or Camera. Sound starts on the first tap.
 
 Track: X (or the Switch button) throws the next switch ahead, G (New track) makes a new random layout, H returns to the demo layout, N toggles the map. Add `?seed=123` to the address to load a particular layout.
+
+Structures (stage 2): stations (flag stop, board-and-batten depot, large depot with water tower, section house and stock pen), wooden water tanks, pile / framed / deck-truss trestles over ravines, and timber-framed or rock-cut tunnels under block hills. All of them are built from whole 1 m blocks with 16 px skins. Each new layout picks its variants at random. Tunnels are dark inside, with a headlamp, and the sound echoes off the lining.
